@@ -1,0 +1,223 @@
+{
+  "stiri": [
+    {
+      "titlu_ro": "OpenAI lanseaza GPT-6.3 Astra cu intelegere nativa audio si video",
+      "titlu_original": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "sursa": "OpenAI",
+      "tip": "lansare",
+      "domenii": [
+        "business-strategie",
+        "enterprise"
+      ],
+      "rezumat": "OpenAI a lansat GPT-6.3 Astra, noul sau model reprezentativ conceput pentru sarcini complexe de lucru. Modelul poate procesa nativ fluxuri audio si video fara a le converti in prealabil in text sau imagini statice, crescand viteza si acuratetea de analiza.",
+      "de_ce_conteaza": "Companiile pot analiza direct inregistrari video de la sedinte, prezentari sau fluxuri operationale fara procesari intermediare costisitoare.",
+      "scor_importanta": 9
+    },
+    {
+      "titlu_ro": "Mozilla descopera 146 de vulnerabilitati in Firefox folosind GPT-6 Cyber",
+      "titlu_original": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "sursa": "OpenAI",
+      "tip": "adoptie",
+      "domenii": [
+        "enterprise",
+        "business-strategie"
+      ],
+      "rezumat": "Mozilla a raportat descoperirea a 146 de erori de securitate in browserul Firefox in doar trei saptamani de testare cu GPT-6 Cyber. Inginerii companiei evalueaza si valideaza fiecare constatare si solutie propusa inainte ca remedierile sa ajunga la utilizatori.",
+      "de_ce_conteaza": "Demonstreaza cum auditurile asistate de agenti AI specializati pot reduce drastic timpul necesar identificarii problemelor critice in aplicațiile enterprise.",
+      "scor_importanta": 8
+    },
+    {
+      "titlu_ro": "Anthropic lanseaza Claude Duet in peste 150 de tari fara lista de asteptare",
+      "titlu_original": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+      "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+      "sursa": "The Decoder",
+      "tip": "lansare",
+      "domenii": [
+        "munca-hr",
+        "enterprise",
+        "business-strategie"
+      ],
+      "rezumat": "Anthropic a eliminat lista de asteptare pentru Claude Duet, agentul sau AI proactiv dedicat fluxurilor de munca. Aplicatia ruleaza pe modelul Claude Opus 5.5, include un browser cloud propriu si se conecteaza la peste 15.000 de integrari de afaceri.",
+      "de_ce_conteaza": "Echipele de management pot delega agentilor AI sarcini complexe multi-pas direct in instrumentele folosite zilnic in companie.",
+      "scor_importanta": 9
+    },
+    {
+      "titlu_ro": "Midjourney lanseaza versiunea V9 cu generare de text, diagrame si modul Thinking",
+      "titlu_original": "Midjourney is back with a major V9 update to its AI image generator",
+      "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+      "sursa": "The Decoder",
+      "tip": "lansare",
+      "domenii": [
+        "creative-media",
+        "business-strategie"
+      ],
+      "rezumat": "Midjourney a migrat toti utilizatorii pe noul model V9, care proceseaza prompturi mai lungi, poate genera tipografie curata si diagrame si include un mod de raționament pentru instructiuni complexe. Update-ul aduce si o interfata web refacuta cu previzualizare in timp real si un modul de scalare 4K.",
+      "de_ce_conteaza": "Departamentele de marketing pot crea infografice si materiale vizuale directe cu text lizibil, fara a depinde de editare manuala ulterioara.",
+      "scor_importanta": 8
+    },
+    {
+      "titlu_ro": "Platforma AI Muse se integreaza cu Adobe, HubSpot, Xero si Gusto",
+      "titlu_original": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "sursa": "TechCrunch AI",
+      "tip": "adoptie",
+      "domenii": [
+        "business-strategie",
+        "munca-hr",
+        "enterprise"
+      ],
+      "rezumat": "Instrumentul de automatizare Muse a adaugat integrari cu platforme populare de afaceri precum Adobe, Airtable, Gusto, HubSpot, Xero si Zendesk, extinzand compatibilitatea cu Slack si Shopify. Conexiunile permit automatizarea fluxurilor de lucru intre operatiuni, HR si contabilitate.",
+      "de_ce_conteaza": "Clientii din HR si finante pot automatiza schimbul de date si rapoartele intre aplicatiile existente fara dezvoltari software dedicate.",
+      "scor_importanta": 8
+    },
+    {
+      "titlu_ro": "Google lanseaza Gemini Transcribe 1 cu preturi mai mici si acuratete sporita",
+      "titlu_original": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+      "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+      "sursa": "The Decoder",
+      "tip": "lansare",
+      "domenii": [
+        "enterprise",
+        "munca-hr"
+      ],
+      "rezumat": "Google a lansat modelele de recunoastere vocala Gemini Transcribe 1 si Gemini Transcribe Live 1, mai rapide si cu pana la 36% mai ieftine decat versiunile anterioare. Modelele permit adaugarea a pana la 1.000 de termeni personalizati pentru a optimiza transcrierea vocabularului tehnic sau intern.",
+      "de_ce_conteaza": "Ofera o solutie accesibila pentru transcrierea automata a sedintelor, apelurilor de suport si interviurilor de recrutare cu vocabular specific companiei.",
+      "scor_importanta": 8
+    },
+    {
+      "titlu_ro": "Gemini in Chrome poate aplica automat abilitati AI salvate si fisiere de referinta",
+      "titlu_original": "Gemini in Chrome can now automatically apply saved AI skills",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "sursa": "TechCrunch AI",
+      "tip": "lansare",
+      "domenii": [
+        "munca-hr",
+        "business-strategie"
+      ],
+      "rezumat": "Google a actualizat Gemini in Chrome, permitand browserului sa aplice automat abilitati salvate in functie de contextul de navigare. Utilizatorii pot crea abilitati noi direct prin conversatie si pot incarca fisiere de referinta care sa insoteasca instructiunile.",
+      "de_ce_conteaza": "Angajatii pot standardiza sarcini repetitive de procesare a datelor web si redactare fara a reintroduce manual prompturi si sabloane.",
+      "scor_importanta": 7
+    },
+    {
+      "titlu_ro": "GUESS creeaza un asistent de styling virtual bazat pe Amazon Bedrock",
+      "titlu_original": "How GUESS builds shoppable looks with Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
+      "sursa": "AWS Machine Learning",
+      "tip": "adoptie",
+      "domenii": [
+        "business-strategie",
+        "enterprise"
+      ],
+      "rezumat": "Brandul de moda GUESS a dezvoltat o aplicatie pe Amazon Bedrock care transforma cautarile in limbaj natural ale clientilor in tinute complete din catalogul live. Sistemul genereaza un plan de cautare structurat si utilizeaza o abordare hibrida de recuperare a produselor.",
+      "de_ce_conteaza": "Retailul si e-commerce-ul pot folosi AI generativ direct pe cataloagele de produse pentru a mari valoarea cosului prin recomandari stilistice contextuale.",
+      "scor_importanta": 8
+    },
+    {
+      "titlu_ro": "O instanta din Marea Britanie decide ca antrenarea modelelor AI nu incalca drepturile de autor",
+      "titlu_original": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+      "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+      "sursa": "The Decoder",
+      "tip": "reglementare",
+      "domenii": [
+        "business-strategie",
+        "siguranta-etica"
+      ],
+      "rezumat": "Curtea de Apel din Marea Britanie a respins apelul Getty Images impotriva Stability AI, stabilind ca ponderile (weights) unui model AI nu contin copii ale materialelor de antrenament. Prin urmare, existenta modelului in sine nu constituie o incalcare a drepturilor de autor.",
+      "de_ce_conteaza": "Creeaza o claritate juridica importanta pentru companiile care dezvolta sau folosesc modele AI antrenate pe date din surse publice.",
+      "scor_importanta": 8
+    },
+    {
+      "titlu_ro": "Flora AI lanseaza Ivy, un agent stil tabla digitala conectat la Photoshop si Figma",
+      "titlu_original": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+      "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+      "sursa": "Wired",
+      "tip": "lansare",
+      "domenii": [
+        "creative-media",
+        "munca-hr"
+      ],
+      "rezumat": "Startup-ul Flora AI a lansat Ivy, un agent care inlocuieste interfata clasica de chat cu o tabla digitala interactiva. Instrumentul se conecteaza la aplicatii profesionale precum Photoshop si Figma pentru a executa comenzi vizuale complexe.",
+      "de_ce_conteaza": "Ofera o modalitate vizuala de colaborare intre echipele de design si agentii AI, direct in aplicatiile folosite de creativi.",
+      "scor_importanta": 7
+    },
+    {
+      "titlu_ro": "Anthropic majoreaza nivelul de risc pentru cercetarea AI autonoma",
+      "titlu_original": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+      "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+      "sursa": "The Decoder",
+      "tip": "cercetare",
+      "domenii": [
+        "siguranta-etica",
+        "business-strategie"
+      ],
+      "rezumat": "Anthropic a anuntat ca modelul sau intern \"Model 7\" a depasit pragul de avertizare privind capacitatea de auto-imbunatatire a codului si cercetarii AI. Ca urmare, compania amana anumite etape de antrenare si intareste masurile de securitate.",
+      "de_ce_conteaza": "Arata ritmul rapid al autonomiei modelelor AI si accentueaza nevoia de politici clare de guvernanta si securitate in companii.",
+      "scor_importanta": 8
+    },
+    {
+      "titlu_ro": "Utilizatorii ChatGPT pot programa consultatii medicale direct din aplicatie",
+      "titlu_original": "ChatGPT users can book doctor appointments through the app now – how it works",
+      "url": "https://www.zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration/",
+      "sursa": "ZDNet AI",
+      "tip": "adoptie",
+      "domenii": [
+        "sanatate-stiinte",
+        "business-strategie"
+      ],
+      "rezumat": "Prin integrarea cu platforma Zocdoc, utilizatorii ChatGPT pot cauta medici si pot efectua programari direct din interfata de chat. Asistentul identifica disponibilitatea orarului si transmite datele catre sistemul de rezervari.",
+      "de_ce_conteaza": "Ilustreaza cum asistentii AI devin interfete directe de vanzare si programare, eliminand pasi intermediari pentru clienti.",
+      "scor_importanta": 7
+    },
+    {
+      "titlu_ro": "Apple HomeView adauga suport pentru ChatGPT, Gemini si Claude",
+      "titlu_original": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "sursa": "The Verge AI",
+      "tip": "lansare",
+      "domenii": [
+        "enterprise",
+        "business-strategie"
+      ],
+      "rezumat": "Apple a lansat o actualizare majora pentru dispozitivul inteligent HomeView, adaugand posibilitatea de a interactiona direct cu modele terte precum ChatGPT, Gemini si Claude. Utilizatorii pot alege asistentul preferat pentru comenzi si conversatii.",
+      "de_ce_conteaza": "Deschiderea ecosistemelor hardware catre modele AI terte faciliteaza adoptia asistentilor vocali inteligenti in medii profesionale si personale.",
+      "scor_importanta": 7
+    },
+    {
+      "titlu_ro": "Google atinge 1 milion de examinari oculare asistate de AI",
+      "titlu_original": "10 years: From a landmark paper to one million AI eye screenings",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+      "sursa": "Google Research",
+      "tip": "adoptie",
+      "domenii": [
+        "sanatate-stiinte",
+        "business-strategie"
+      ],
+      "rezumat": "La zece ani de la primele cercetari, Google a raportat depasirea pragului de un milion de examinari oculare efectuate cu algoritmi AI pentru depistarea retinopatiei diabetice. Tehnologia este utilizata in clinici din intreaga lume.",
+      "de_ce_conteaza": "Confirma maturitatea solutiilor AI de diagnostic si impactul economic si operational pe termen lung in medicina.",
+      "scor_importanta": 7
+    }
+  ],
+  "rezumat_zilei": "Ziua de astazi este marcata de extinderea masiva a integrarii agentilor AI si a modelelor multimodale direct in instrumentele de lucru ale companiilor. Lansarea modelului GPT-6.3 Astra de la OpenAI si accesibilitatea globala a Claude Duet arata o tranzitie clara de la asistentii conversationali simpli la agenti autonomi capabili sa execute sarcini complexe. In paralel, marile platforme precum Muse, Gemini si Apple adapteaza interfetele si integrarile software pentru a permite automatizarea directa a fluxurilor de afaceri, HR si servicii client.",
+  "recomandari_practice": [
+    {
+      "titlu": "Automatizarea fluxurilor de HR si contabilitate prin integrarile Muse",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "ce_este": "Platforma Muse s-a conectat oficial la aplicatii precum Gusto (HR/salarizare) si Xero (contabilitate), permitand schimbul automat de date si comenzi.",
+      "cum_folosesti": "Conecteaza conturile de Xero sau Gusto ale clientilor tai in Muse. Configureaza instructiuni in limbaj natural pentru generarea rapoartelor de salarizare si reconcilierea facturilor, eliminand introducerea manuala a datelor."
+    },
+    {
+      "titlu": "Standardizarea rutinelor de lucru ale echipei cu Gemini in Chrome",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "ce_este": "Gemini in Chrome permite crearea si salvarea de abilitati AI personalizate care se aplica automat contextului de pe ecran.",
+      "cum_folosesti": "Creeaza o abilitate Gemini incarcand ghidul de brand al clientului sau sablonul de raspuns pentru suport clienti. In sesiunile de training, arata-le angajatilor cum browserul aplica automat aceste reguli la deschiderea portalului CRM."
+    },
+    {
+      "titlu": "Optimizarea costurilor de transcriere a sedintelor cu Gemini Transcribe 1",
+      "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+      "ce_este": "Google a lansat noul model de transcriere vocala Gemini Transcribe 1, mai ieftin cu 36% si configurabil cu vocabular intern.",
+      "cum_folosesti": "Recomanda clientilor inlocuirea instrumentelor scumpe de transcriere cu API-ul Gemini Transcribe 1. Adauga denumirile produselor si jargonul de HR/management al clientului in lista de 1.000 de termeni personalizati pentru a genera minute de sedinta fara erori."
+    }
+  ]
+}
