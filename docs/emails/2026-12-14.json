@@ -1,0 +1,235 @@
+{
+  "stiri": [
+    {
+      "titlu_ro": "OpenAI lanseaza Skydive pentru a permite ChatGPT sa controleze computerul",
+      "titlu_original": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "sursa": "The Verge AI",
+      "tip": "lansare",
+      "domenii": [
+        "business-strategie",
+        "enterprise"
+      ],
+      "rezumat": "OpenAI a lansat o actualizare majora pentru aplicatia desktop ChatGPT pe macOS, denumita Skydive. Bazata pe noul model GPT-6.1 Terra, unealta permite IA-ului sa urmareasca ecranul in timp real si sa execute actiuni pe computer la o viteza mult superioara introducerii manuale.",
+      "de_ce_conteaza": "Reduce masiv timpul de executie pentru sarcini administrative ce implica navigarea prin interfete software vizuale neintegrate prin API.",
+      "scor_importanta": 9
+    },
+    {
+      "titlu_ro": "Google transforma Gemini intr-un agent autonom proactiv",
+      "titlu_original": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+      "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+      "sursa": "The Decoder",
+      "tip": "lansare",
+      "domenii": [
+        "business-strategie",
+        "enterprise"
+      ],
+      "rezumat": "Google lanseaza o versiune actualizata a asistentului Gemini, capabila sa ruleze sarcini autonome in fundal si sa initieze conversatii zilnice de urmarire fara solicitare directa. Agentul unifica planificarea, aplicatiile din ecosistemul Google si sarcinile complexe intr-un singur fir continuu.",
+      "de_ce_conteaza": "Schimba paradigma de utilizare AI de la comenzi punctuale la delegare continua de procese operationale.",
+      "scor_importanta": 9
+    },
+    {
+      "titlu_ro": "OpenAI integreaza functiile de agent Work direct in chatul standard",
+      "titlu_original": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
+      "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+      "sursa": "The Decoder",
+      "tip": "lansare",
+      "domenii": [
+        "business-strategie",
+        "munca-hr"
+      ],
+      "rezumat": "OpenAI a renuntat la modulul separat Work, integrand capabilitatile avansate de rationament si mecano-agenti direct in interfata obisnuita a ChatGPT. Platforma comuta automat la un nivel mai inalt de rationament atunci cand identifica o sarcina complexa.",
+      "de_ce_conteaza": "Simplifica experienta utilizatorilor din companii, eliminand frictiunea selectarii manuale a modelelor speciale.",
+      "scor_importanta": 8
+    },
+    {
+      "titlu_ro": "62% dintre liderii AI ezita sa prezinte cifrele privind ROI-ul catre investitori",
+      "titlu_original": "62% of AI leaders are afraid to reveal ROI numbers to investors – here’s why",
+      "url": "https://www.zdnet.com/innovation/ai-roi-enterprise-dataiku-2026-survey/",
+      "sursa": "ZDNet AI",
+      "tip": "adoptie",
+      "domenii": [
+        "business-strategie",
+        "enterprise"
+      ],
+      "rezumat": "Un studiu recent arata ca o majoritate covarsitoare a directorilor responsabili de initiativele AI ezita sa raporteze randamentul investitiilor catre actionari. Dificultatea de a cuantifica beneficiile indirecte si costurile fluctuante ale infrastructurii sunt principalele cauze mentionate.",
+      "de_ce_conteaza": "Sublineaza necesitatea critica ca consultantii sa ajute firmele sa stabileasca metrici clare de performanta financiara inainte de adoptare.",
+      "scor_importanta": 8
+    },
+    {
+      "titlu_ro": "Startup-urile platesc experti medicali pentru a le crea clone AI de analiza",
+      "titlu_original": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "sursa": "MIT Tech Review AI",
+      "tip": "adoptie",
+      "domenii": [
+        "business-strategie",
+        "sanatate-stiinte"
+      ],
+      "rezumat": "Companiile farmaceutice si startup-urile de cercetare platesc medici cu tarife mari pentru a-si antrena clone digitale menite sa raspunda la chestionare de piata. Metoda permite intervievarea virtuala instantanee a profilului de decizie medicala la o fractiune din costul traditional.",
+      "de_ce_conteaza": "Arata un nou model de valorificare a expertizei umane prin automatizarea studiilor de piata complexe.",
+      "scor_importanta": 7
+    },
+    {
+      "titlu_ro": "Scadere rapida a interesului tinerilor pentru continutul generat de AI",
+      "titlu_original": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "sursa": "Hacker News",
+      "tip": "cercetare",
+      "domenii": [
+        "creative-media",
+        "business-strategie"
+      ],
+      "rezumat": "Un raport privind comportamentul consumatorilor tineri revela o saturatie accelerata si o pierdere a interesului fata de clipurile si imaginile generate sintetic. Utilizatorii incep sa penalizeze lipsa de autenticitate si productia automatizata fara valoare adaugata.",
+      "de_ce_conteaza": "Este un semnal de alarma pentru echipele de marketing ca automatizarea totala a crearii de continut poate afecta negativ perceptia brandului.",
+      "scor_importanta": 8
+    },
+    {
+      "titlu_ro": "DeepSeek actualizeaza V4.1-Flash cu apeluri paralele de unelte si control PC",
+      "titlu_original": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+      "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+      "sursa": "The Decoder",
+      "tip": "lansare",
+      "domenii": [
+        "business-strategie",
+        "enterprise"
+      ],
+      "rezumat": "DeepSeek a lansat o versiune optimizata a modelului Flash, adaugand capabilitati de executare simultana a uneltelor externe si navigare pe ecran. Desi mentine un pret scazut al API-ului, modelul ofera performante sporite in testele de automatizare.",
+      "de_ce_conteaza": "Ofera o optiune foarte accesibila ca pret pentru companiile care construiesc agenți interni de automatizare fara costuri mari.",
+      "scor_importanta": 7
+    },
+    {
+      "titlu_ro": "Meta a cumparat stocuri masive de carti fizice pentru a antrena modelele AI",
+      "titlu_original": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "sursa": "The Verge AI",
+      "tip": "incident",
+      "domenii": [
+        "siguranta-etica",
+        "business-strategie"
+      ],
+      "rezumat": "Documente dintr-un proces privind drepturile de autor arata ca Meta a achizitionat milioane de carti tiparite pentru a le scana industrial in cadrul proiectului secret Vellum. Compania a incercat astfel sa ocoleasca acuzatiile directe de piraterie digitala.",
+      "de_ce_conteaza": "Evidentiaza riscurile juridice majore legate de datele de antrenament pe care companiile trebuie sa le ia in calcul.",
+      "scor_importanta": 7
+    },
+    {
+      "titlu_ro": "Apple amana lansarea functiilor AI cu ascultare continua",
+      "titlu_original": "Apple is delaying Siri Recap and Live Rewind",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "sursa": "The Verge AI",
+      "tip": "lansare",
+      "domenii": [
+        "siguranta-etica",
+        "business-strategie"
+      ],
+      "rezumat": "Apple a decis sa mentina in versiune beta functiile Siri Recap si Live Rewind, destinate ceasurilor inteligente, amanand lansarea publica. Decizia vine pe fundalul nevoii de a optimiza consumul de resurse si confidentialitatea datelor audio colectate continuu.",
+      "de_ce_conteaza": "Arata ca gigantii tech devin mai precauti in privinta functiilor AI omniprezente care ridica semne de intrebare privind confidentialitatea.",
+      "scor_importanta": 6
+    },
+    {
+      "titlu_ro": "Experimentele de salarizare algoritmica destabilizeaza sectorul medical",
+      "titlu_original": "Algorithmic Wage Experiments Destabilize Nursing",
+      "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
+      "sursa": "Hacker News",
+      "tip": "cercetare",
+      "domenii": [
+        "munca-hr",
+        "siguranta-etica"
+      ],
+      "rezumat": "Un studiu AI Now Institute analizeaza modul in care ajustarea dinamica si algoritmica a salariilor in domeniul asistentei medicale produce fluctuatii imprevizibile de venit. Raportul subliniaza ca remunerarea variabila bazata pe AI poate creste nemultumirea angajatilor si fluctuatia de personal.",
+      "de_ce_conteaza": "Un avertisment esential pentru departamentele HR care iau in calcul algoritmi automati pentru stabilirea compensatiilor.",
+      "scor_importanta": 7
+    },
+    {
+      "titlu_ro": "Campanie cibernetica activa care tinteste mecano-agentii AI autonomi",
+      "titlu_original": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "sursa": "Hacker News",
+      "tip": "incident",
+      "domenii": [
+        "enterprise",
+        "siguranta-etica"
+      ],
+      "rezumat": "Cercetatorii in securitate au identificat o campanie numita AI Hulud, conceputa special pentru a exploata prompturile si instructiunile primite de mecano-agentii AI autonomi. Atacatorii incerca sa deturneze agentii interni ai companiilor pentru a extrage date confidentiale.",
+      "de_ce_conteaza": "Arata ca securizarea agentilor AI este o conditie obligatorie inainte de a le oferi acces la sisteme enterprise.",
+      "scor_importanta": 8
+    },
+    {
+      "titlu_ro": "AWS prezinta cadrul de guvernanta si control al costurilor pentru agenții AI",
+      "titlu_original": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+      "sursa": "AWS Machine Learning",
+      "tip": "adoptie",
+      "domenii": [
+        "enterprise",
+        "business-strategie"
+      ],
+      "rezumat": "Amazon Web Services a detaliat noile instrumente destinate monitorizarii flotelor de mecano-agenti din companii. Solutiile permit stabilirea de limite clare de buget, permisiuni stricte si trasabilitatea deciziilor luate de agentii autonomi.",
+      "de_ce_conteaza": "Ofera infrastructura necesara pentru ca echipele de management sa poata scala proiectele AI fara riscul derapajelor financiare.",
+      "scor_importanta": 8
+    },
+    {
+      "titlu_ro": "Coreea de Sud lanseaza un serviciu AI gratuit sustinut de stat",
+      "titlu_original": "South Korea launches free, government-backed AI service to rival ChatGPT",
+      "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt",
+      "sursa": "The Decoder",
+      "tip": "business",
+      "domenii": [
+        "business-strategie",
+        "romania-ue"
+      ],
+      "rezumat": "Guvernul sud-coreean a pus la dispozitia cetatenilor si companiilor o platforma AI gratuita pentru a reduce dependenta de solutiile americane. Initiativa face parte dintr-o strategie nationala de suveranitate tehnologica si sprijinire a adoptiei locale.",
+      "de_ce_conteaza": "Ilustreaza tendinta globala a statelor de a oferi alternative publice la marile modele comerciale din SUA.",
+      "scor_importanta": 7
+    },
+    {
+      "titlu_ro": "Utilizatorii Claude indica siguranta AI drept principala lor cerinta",
+      "titlu_original": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "sursa": "TechCrunch AI",
+      "tip": "opinie",
+      "domenii": [
+        "siguranta-etica",
+        "business-strategie"
+      ],
+      "rezumat": "Un sondaj efectuat de Anthropic pe aproape jumatate de milion de utilizatori arata ca siguranta si predictibilitatea raspunsurilor sunt mai importante pentru ei decat viteza sau adaugarea de noi functii. Utilizatorii profesionisti pun accent pe protectia datelor si acuratete.",
+      "de_ce_conteaza": "Reconfirma faptul ca in mediul de afaceri increderea si securitatea primaza in fata inovatiei brute.",
+      "scor_importanta": 6
+    },
+    {
+      "titlu_ro": "Un designer foloseste Codex pentru a duce ideile directe in productie",
+      "titlu_original": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "sursa": "OpenAI",
+      "tip": "adoptie",
+      "domenii": [
+        "business-strategie",
+        "munca-hr"
+      ],
+      "rezumat": "Studiul de caz prezentat de OpenAI arata cum un designer fara pregatire de programare a utilizat Codex pentru a crea interfete si animatii functionale integrate direct in productie. Procesul a eliminat blocajele clasice dintre echipele de design si cele de dezvoltare.",
+      "de_ce_conteaza": "Exemplu practic despre modul in care uneltele de generare de cod redefinesc rolurile traditionale in echipele de produs.",
+      "scor_importanta": 7
+    }
+  ],
+  "rezumat_zilei": "Ziua de astazi este marcata de o tranziție majora de la asistenti pasivi de tip chat la agenti autonomi capabili sa preia controlul direct asupra sistemelor de calcul, exemplificata de lansarile Skydive de la OpenAI si noul agent Gemini de la Google. In paralel, presiunea asupra companiilor de a demonstra un ROI clar creste, in timp ce tot mai multi lideri de business ezita sa raporteze cifre concrete catre investitori. Pe masura ce automatizarea patrunde adanc in fluxurile de lucru enterprise si in analiza de piata, guvernanta agentilor, securitatea cibernetica si claritatea costurilor devin prioritati strategice absolute.",
+  "recomandari_practice": [
+    {
+      "titlu": "Automatizare prin controlul ecranului cu ChatGPT Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "ce_este": "O functionalitate noua in aplicatia ChatGPT pentru macOS care permite modelului sa vada ecranul in timp real si sa execute comenzi directe (click-uri, tastare) la viteze net superioare umane.",
+      "cum_folosesti": "Foloseste aceasta unealta pentru a le arata clientilor tai cum pot automatiza sarcini repetitive de introducere de date intre aplicatii legacy care nu au API-uri integrate. Configureaza un flux de lucru demonstrativ pe propriul Mac (ex. extragere date dintr-un PDF neformatat si introducere intr-un CRM desktop) pentru a ilustra reducerile masive de timp."
+    },
+    {
+      "titlu": "Simplificarea fluxurilor interne prin unificarea modulului Work in ChatGPT",
+      "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+      "ce_este": "OpenAI a integrat capabilitatile avansate de agent ('Work') direct in conversatia standard ChatGPT, eliminand comutarea manuala a modurilor de catre utilizator.",
+      "cum_folosesti": "Recomanda echipelor de management si HR sa isi simplifice procedurile interne de instruire. In loc sa inveti angajatii cand sa schimbe modurile in ChatGPT, creeaza ghiduri rapide de tip 'prompting direct' care permit sistemului sa isi selecteze singur nivelul de rationament necesar pentru sarcini complexe de analiza."
+    },
+    {
+      "titlu": "Cadrul AWS de guvernanta si control al costurilor pentru flote de agenti AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+      "ce_este": "O metodologie si o suita de servicii oferite de AWS pentru monitorizarea, limitarea bugetara si guvernanta flotelor de agenti autonomi enterprise.",
+      "cum_folosesti": "Utilizeaza cadrul conceptual oferit in articol in sesiunile tale de consultanta strategica pentru echipele de management. Construieste un audit in 4 pasi (Guvernanta, Integrare, Capabilitati, Masurare ROI) pentru clientii care vor sa treaca de la proiecte pilot cu agenti AI la implementare la scara larga fara riscuri financiare."
+    }
+  ]
+}
